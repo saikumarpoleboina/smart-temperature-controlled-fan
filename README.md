@@ -165,5 +165,5 @@ Add original project images to a folder such as `docs/images/` and embed them be
 
 ## Author Information
 
-**Author:** *Add your name*
-**Portfolio / LinkedIn / GitHub:** *Add profile links*
+- **Author:** Poleboina Saikumar
+- **Institution:** Vasavi College of Engineering
