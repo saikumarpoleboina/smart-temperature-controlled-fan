@@ -1,0 +1,21 @@
+# Local credentials and environment files
+.env
+.env.*
+!.env.example
+secrets.h
+secrets.local.h
+credentials.h
+credentials.local.h
+
+# Arduino IDE / build output
+build/
+*.elf
+*.hex
+*.bin
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
